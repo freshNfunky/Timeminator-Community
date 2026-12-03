@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/hero.jpg" alt="Timeminator" width="240">
+  <img src="docs/images/social-preview.jpg" alt="Timeminator — time tracking and project control, self-hosted" width="880">
 </p>
 
 <h1 align="center">Timeminator Community</h1>
