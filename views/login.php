@@ -6,6 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= h(t('login.title')) ?> · <?= h(cfg('app_name', 'Timeminator')) ?></title>
 <link rel="stylesheet" href="<?= h(asset('app.css')) ?>">
+<link rel="icon" type="image/svg+xml" href="<?= h(asset('favicon.svg')) ?>">
+<link rel="icon" sizes="32x32" href="<?= h(asset('favicon-32.png')) ?>">
+<link rel="icon" href="<?= h(asset('favicon.ico')) ?>">
+<link rel="apple-touch-icon" href="<?= h(asset('apple-touch-icon.png')) ?>">
 </head>
 <body class="auth-body">
 <div class="auth-card">
