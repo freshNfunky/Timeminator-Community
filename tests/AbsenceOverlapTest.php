@@ -49,7 +49,7 @@ final class AbsenceOverlapTest extends TestCase
         ]);
 
         $this->expectException(RuntimeException::class);
-        $this->expectExceptionMessage('Ueberlappt');
+        $this->expectExceptionMessage('Überlappt');
         AbsenceRepo::save([
             'user_id'     => $this->uid,
             'category_id' => $this->urlaubCatId,

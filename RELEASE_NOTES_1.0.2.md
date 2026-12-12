@@ -26,6 +26,12 @@ späteren Release vorbehalten.
 > und sind noch nicht muttersprachlich geprüft. Rückmeldungen zu Formulierungen
 > sind willkommen.
 
+## Behoben: echte Umlaute im Deutschen
+
+Die deutsche Basis war auf ASCII-Umschrift zurückgefallen (`Loeschen`,
+`Zurueck`, `gueltig`, `Oeffne` …). 292 Texte tragen wieder korrekte Umlaute
+`ä`/`ö`/`ü`/`ß` — in Beschriftungen, Meldungen und im Passwort-Reset-Mailtext.
+
 ## Update
 
 - **Docker:** ein neues Image-Tag ziehen und den Container neu erstellen –
