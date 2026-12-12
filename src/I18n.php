@@ -23,7 +23,7 @@ declare(strict_types=1);
 final class I18n
 {
     public const DEFAULT       = 'de';
-    public const SUPPORTED     = ['de', 'en'];
+    public const SUPPORTED     = ['de', 'en', 'pl', 'ru'];
     private const SESSION_KEY  = '_locale';
     private const QUERY_PARAM  = 'lang';
 
@@ -177,6 +177,8 @@ final class I18n
         return [
             ['code' => 'de', 'label' => 'German',  'native' => 'Deutsch'],
             ['code' => 'en', 'label' => 'English', 'native' => 'English'],
+            ['code' => 'pl', 'label' => 'Polish',  'native' => 'Polski'],
+            ['code' => 'ru', 'label' => 'Russian', 'native' => 'Русский'],
         ];
     }
 
