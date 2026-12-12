@@ -16,6 +16,26 @@ version heading when a release is cut.
 
 ## [Unreleased]
 
+## [1.0.2] — 2026-12-12
+
+Patch release. Adds Polish and Russian as full UI languages.
+
+### Added
+
+- **Polish (`pl`) and Russian (`ru`) UI locales.** The interface is now
+  available in four languages — German, English, Polish, Russian. Both new
+  catalogs cover every key in the German base (`lang/de.php`); a still-missing
+  key falls back to German. The language switcher (login, installer and the
+  user menu) and the `?lang=` / `Accept-Language` detection pick up the new
+  locales automatically. Dates, numbers and currency are not yet localized.
+  Translations are machine-generated and pending native-speaker review.
+
+### Internal
+
+- `tests/LocaleCatalogCoverageTest.php` enforces that every supported locale
+  stays in lockstep with `lang/de.php` — no missing or stray keys, and matching
+  `:placeholder` / `%s` tokens.
+
 ## [1.0.1] — 2026-11-27
 
 Patch release. Fixes Docker persistence so the "one container" story holds.
