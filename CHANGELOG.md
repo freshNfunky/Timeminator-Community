@@ -18,7 +18,8 @@ version heading when a release is cut.
 
 ## [1.0.2] — 2026-12-12
 
-Patch release. Adds Polish and Russian as full UI languages.
+Patch release. Adds Polish and Russian as full UI languages, and restores the
+real German umlauts that had regressed to ASCII.
 
 ### Added
 
@@ -35,6 +36,13 @@ Patch release. Adds Polish and Russian as full UI languages.
 - `tests/LocaleCatalogCoverageTest.php` enforces that every supported locale
   stays in lockstep with `lang/de.php` — no missing or stray keys, and matching
   `:placeholder` / `%s` tokens.
+
+### Fixed
+
+- **Real German umlauts in `lang/de.php`.** The German base locale had regressed
+  to ASCII transliteration (`Loeschen`, `Zurueck`, `gueltig`, `Oeffne`, …); 292
+  strings now carry proper `ä`/`ö`/`ü`/`ß` again — labels, messages and the
+  password-reset mail body. Restores the intent of #171, which had been lost.
 
 ## [1.0.1] — 2026-11-27
 

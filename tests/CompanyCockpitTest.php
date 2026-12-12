@@ -193,7 +193,7 @@ final class CompanyCockpitTest extends TestCase
         );
         $de = include dirname(__DIR__) . '/lang/de.php';
         self::assertStringContainsString(
-            'gruen = Soll gesetzt',
+            'grün = Soll gesetzt',
             $de['cockpit.company_matrix_subtitle'],
             'Matrix-Tooltip muss die Farblegende enthalten (konsolidiert aus matrix_legend)'
         );
