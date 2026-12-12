@@ -16,6 +16,34 @@ version heading when a release is cut.
 
 ## [Unreleased]
 
+## [1.0.2] — 2026-12-12
+
+Patch release. Adds Polish and Russian as full UI languages, and restores the
+real German umlauts that had regressed to ASCII.
+
+### Added
+
+- **Polish (`pl`) and Russian (`ru`) UI locales.** The interface is now
+  available in four languages — German, English, Polish, Russian. Both new
+  catalogs cover every key in the German base (`lang/de.php`); a still-missing
+  key falls back to German. The language switcher (login, installer and the
+  user menu) and the `?lang=` / `Accept-Language` detection pick up the new
+  locales automatically. Dates, numbers and currency are not yet localized.
+  Translations are machine-generated and pending native-speaker review.
+
+### Internal
+
+- `tests/LocaleCatalogCoverageTest.php` enforces that every supported locale
+  stays in lockstep with `lang/de.php` — no missing or stray keys, and matching
+  `:placeholder` / `%s` tokens.
+
+### Fixed
+
+- **Real German umlauts in `lang/de.php`.** The German base locale had regressed
+  to ASCII transliteration (`Loeschen`, `Zurueck`, `gueltig`, `Oeffne`, …); 292
+  strings now carry proper `ä`/`ö`/`ü`/`ß` again — labels, messages and the
+  password-reset mail body. Restores the intent of #171, which had been lost.
+
 ## [1.0.1] — 2026-11-27
 
 Patch release. Fixes Docker persistence so the "one container" story holds.

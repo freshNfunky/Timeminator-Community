@@ -16,6 +16,10 @@ $__banner    = Banners::isVisible();
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= h($__title) ?> · <?= h(cfg('app_name', 'Timeminator')) ?></title>
 <link rel="stylesheet" href="<?= h(asset('app.css')) ?>">
+<link rel="icon" type="image/svg+xml" href="<?= h(asset('favicon.svg')) ?>">
+<link rel="icon" sizes="32x32" href="<?= h(asset('favicon-32.png')) ?>">
+<link rel="icon" href="<?= h(asset('favicon.ico')) ?>">
+<link rel="apple-touch-icon" href="<?= h(asset('apple-touch-icon.png')) ?>">
 <?php if ($__colors): ?>
 <style nonce="<?= h($__nonce) ?>">
 <?php foreach ($__colors as $__c): ?>

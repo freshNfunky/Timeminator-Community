@@ -38,6 +38,12 @@ CREATE TABLE IF NOT EXISTS users (
   FOREIGN KEY (role_id) REFERENCES roles(id) ON DELETE SET NULL
 );
 
+CREATE TABLE IF NOT EXISTS user_prefs (
+  user_id INTEGER PRIMARY KEY,
+  locale  TEXT NULL,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
 CREATE TABLE IF NOT EXISTS clients (
   id            INTEGER PRIMARY KEY AUTOINCREMENT,
   name          TEXT NOT NULL,
@@ -326,6 +332,7 @@ CREATE TABLE IF NOT EXISTS employee_terms (
   weekly_hours    REAL    NOT NULL DEFAULT 40,
   vacation_days   REAL    NOT NULL DEFAULT 25,
   holiday_region  TEXT    NULL,
+  workday_mask    TEXT    NULL,
   created_at      TEXT    NOT NULL,
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
