@@ -107,7 +107,7 @@ that one person has exactly one booking at any moment — manual entries, timers
 and internal processes all share the same check — and the dashboard's 8h bracket
 keeps the day counter honest. Each entry keeps its origin, so history stays stable.
 
-![Time entries list and calendar](Media/screenshots/02-zeiteintraege.png)
+![Time entries list and calendar](Media/screenshots/02-entries-list.png)
 
 ### Clients → projects → work packages → tasks
 
@@ -115,12 +115,12 @@ A real hierarchy, not free-text tags. Clients hold projects, projects hold work
 packages, work packages and tasks classify each entry — with codes and colors.
 
 <p>
-  <img src="Media/screenshots/04-kunden.png" width="49%" alt="Clients">
-  <img src="Media/screenshots/05-projekte.png" width="49%" alt="Projects">
+  <img src="Media/screenshots/05-clients.png" width="49%" alt="Clients">
+  <img src="Media/screenshots/06-projects.png" width="49%" alt="Projects">
 </p>
 <p>
-  <img src="Media/screenshots/06-arbeitspakete.png" width="49%" alt="Work packages">
-  <img src="Media/screenshots/07-aufgaben.png" width="49%" alt="Tasks">
+  <img src="Media/screenshots/07-workpackages.png" width="49%" alt="Work packages">
+  <img src="Media/screenshots/08-tasks.png" width="49%" alt="Tasks">
 </p>
 
 ### Statistics, time series and proof views
@@ -131,8 +131,8 @@ rule-based filter with an optional cutover date — that works for any set of
 projects without hardcoding.
 
 <p>
-  <img src="Media/screenshots/03-statistik.png" width="49%" alt="Statistics">
-  <img src="Media/screenshots/08-sichten.png" width="49%" alt="Saved proof views">
+  <img src="Media/screenshots/03-statistics.png" width="49%" alt="Statistics">
+  <img src="Media/screenshots/09-proof-views.png" width="49%" alt="Saved proof views">
 </p>
 
 ### CSV import with per-batch rollback
